@@ -18,12 +18,14 @@ export function Play({ state, onCorrect, onSkip }: Props) {
   return (
     <section className="screen play">
       <header className="play-top">
-        <div className={`timer ${urgent ? 'is-urgent' : ''}`} aria-live="polite">
-          {formatTime(state.remainingSec)}
+        <div className="play-meta">
+          <div className={`timer ${urgent ? 'is-urgent' : ''}`} aria-live="polite">
+            {formatTime(state.remainingSec)}
+          </div>
+          <p className="kicker">
+            Round {state.currentRound} · Team {state.currentTeam}
+          </p>
         </div>
-        <p className="kicker">
-          Round {state.currentRound} · Team {state.currentTeam}
-        </p>
         <Scoreboard scores={state.scores} highlight={state.currentTeam} />
       </header>
 
