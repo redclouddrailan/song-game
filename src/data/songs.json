@@ -1,0 +1,3502 @@
+[
+  {
+    "id": "anak",
+    "title": "Anak",
+    "artist": "Freddie Aguilar",
+    "year": 1978,
+    "era": "classic"
+  },
+  {
+    "id": "himig-natin",
+    "title": "Himig Natin",
+    "artist": "Juan de la Cruz Band",
+    "year": 1973,
+    "era": "classic"
+  },
+  {
+    "id": "laki-sa-layaw",
+    "title": "Laki sa Layaw",
+    "artist": "Mike Hanopol",
+    "year": 1977,
+    "era": "classic"
+  },
+  {
+    "id": "balong-malalim",
+    "title": "Balong Malalim",
+    "artist": "Mike Hanopol",
+    "year": 1978,
+    "era": "classic"
+  },
+  {
+    "id": "bayan-ko",
+    "title": "Bayan Ko",
+    "artist": "Freddie Aguilar",
+    "year": 1979,
+    "era": "classic"
+  },
+  {
+    "id": "magdalena",
+    "title": "Magdalena",
+    "artist": "Freddie Aguilar",
+    "year": 1979,
+    "era": "classic"
+  },
+  {
+    "id": "handog",
+    "title": "Handog",
+    "artist": "Florante",
+    "year": 1978,
+    "era": "classic"
+  },
+  {
+    "id": "ako-y-pinoy",
+    "title": "Ako'y Pinoy",
+    "artist": "Florante",
+    "year": 1978,
+    "era": "classic"
+  },
+  {
+    "id": "tayo-y-mga-pinoy",
+    "title": "Tayo'y Mga Pinoy",
+    "artist": "Heber Bartolome",
+    "year": 1978,
+    "era": "classic"
+  },
+  {
+    "id": "masdan-mo-ang-kapaligiran",
+    "title": "Masdan Mo Ang Kapaligiran",
+    "artist": "Asin",
+    "year": 1978,
+    "era": "classic"
+  },
+  {
+    "id": "balita",
+    "title": "Balita",
+    "artist": "Asin",
+    "year": 1984,
+    "era": "classic"
+  },
+  {
+    "id": "himig-ng-pag-ibig",
+    "title": "Himig ng Pag-ibig",
+    "artist": "Asin",
+    "year": 1978,
+    "era": "classic"
+  },
+  {
+    "id": "ang-bayan-kong-sinilangan",
+    "title": "Ang Bayan Kong Sinilangan",
+    "artist": "Asin",
+    "year": 1978,
+    "era": "classic"
+  },
+  {
+    "id": "karaniwang-tao",
+    "title": "Karaniwang Tao",
+    "artist": "Joey Ayala",
+    "year": 1991,
+    "era": "classic"
+  },
+  {
+    "id": "papel",
+    "title": "Papel",
+    "artist": "Joey Ayala",
+    "year": 1991,
+    "era": "classic"
+  },
+  {
+    "id": "magkaugnay",
+    "title": "Magkaugnay",
+    "artist": "Joey Ayala",
+    "year": 1997,
+    "era": "classic"
+  },
+  {
+    "id": "kanlungan",
+    "title": "Kanlungan",
+    "artist": "Buklod",
+    "year": 1989,
+    "era": "classic"
+  },
+  {
+    "id": "dahil-sa-iyo",
+    "title": "Dahil Sa Iyo",
+    "artist": "Pilita Corrales",
+    "year": 1964,
+    "era": "classic"
+  },
+  {
+    "id": "kay-ganda-ng-ating-musika",
+    "title": "Kay Ganda ng Ating Musika",
+    "artist": "Hajji Alejandro",
+    "year": 1979,
+    "era": "classic"
+  },
+  {
+    "id": "may-minamahal",
+    "title": "May Minamahal",
+    "artist": "Hajji Alejandro",
+    "year": 1977,
+    "era": "classic"
+  },
+  {
+    "id": "gaano-ko-ikaw-kamahal",
+    "title": "Gaano Ko Ikaw Kamahal",
+    "artist": "Celeste Legaspi",
+    "year": 1979,
+    "era": "classic"
+  },
+  {
+    "id": "saranggola-ni-pepe",
+    "title": "Saranggola ni Pepe",
+    "artist": "Celeste Legaspi",
+    "year": 1977,
+    "era": "classic"
+  },
+  {
+    "id": "ako-ay-pilipino",
+    "title": "Ako Ay Pilipino",
+    "artist": "Kuh Ledesma",
+    "year": 1981,
+    "era": "classic"
+  },
+  {
+    "id": "dito-ba",
+    "title": "Dito Ba",
+    "artist": "Kuh Ledesma",
+    "year": 1982,
+    "era": "classic"
+  },
+  {
+    "id": "pers-lab",
+    "title": "Pers Lab",
+    "artist": "Hotdog",
+    "year": 1976,
+    "era": "classic"
+  },
+  {
+    "id": "tl-ako-sa-yo",
+    "title": "T.L. Ako Sa'yo",
+    "artist": "Cinderella",
+    "year": 1976,
+    "era": "classic"
+  },
+  {
+    "id": "bato-sa-buhangin",
+    "title": "Bato sa Buhangin",
+    "artist": "Cinderella",
+    "year": 1976,
+    "era": "classic"
+  },
+  {
+    "id": "awitin-mo-at-isasayaw-ko",
+    "title": "Awitin Mo at Isasayaw Ko",
+    "artist": "VST & Company",
+    "year": 1979,
+    "era": "classic"
+  },
+  {
+    "id": "katawan",
+    "title": "Katawan",
+    "artist": "Hagibis",
+    "year": 1979,
+    "era": "classic"
+  },
+  {
+    "id": "sumayaw-sumunod",
+    "title": "Sumayaw, Sumunod",
+    "artist": "The Boyfriends",
+    "year": 1976,
+    "era": "classic"
+  },
+  {
+    "id": "macho-gwapito",
+    "title": "Macho Gwapito",
+    "artist": "Rico J. Puno",
+    "year": 1979,
+    "era": "classic"
+  },
+  {
+    "id": "kapalaran",
+    "title": "Kapalaran",
+    "artist": "Rico J. Puno",
+    "year": 1977,
+    "era": "classic"
+  },
+  {
+    "id": "bakit-ba",
+    "title": "Bakit Ba",
+    "artist": "Rico J. Puno",
+    "year": 1978,
+    "era": "classic"
+  },
+  {
+    "id": "ang-huling-el-bimbo",
+    "title": "Ang Huling El Bimbo",
+    "artist": "Eraserheads",
+    "year": 1997,
+    "era": "classic"
+  },
+  {
+    "id": "pare-ko",
+    "title": "Pare Ko",
+    "artist": "Eraserheads",
+    "year": 1993,
+    "era": "classic"
+  },
+  {
+    "id": "alapaap",
+    "title": "Alapaap",
+    "artist": "Eraserheads",
+    "year": 1994,
+    "era": "classic"
+  },
+  {
+    "id": "ligaya-eheads",
+    "title": "Ligaya",
+    "artist": "Eraserheads",
+    "year": 1993,
+    "era": "classic"
+  },
+  {
+    "id": "magasin",
+    "title": "Magasin",
+    "artist": "Eraserheads",
+    "year": 1995,
+    "era": "classic"
+  },
+  {
+    "id": "minsan",
+    "title": "Minsan",
+    "artist": "Eraserheads",
+    "year": 1994,
+    "era": "classic"
+  },
+  {
+    "id": "toyang",
+    "title": "Toyang",
+    "artist": "Eraserheads",
+    "year": 1993,
+    "era": "classic"
+  },
+  {
+    "id": "huwag-mo-nang-itanong",
+    "title": "Huwag Mo Nang Itanong",
+    "artist": "Eraserheads",
+    "year": 1997,
+    "era": "classic"
+  },
+  {
+    "id": "kailan-eheads",
+    "title": "Kailan",
+    "artist": "Eraserheads",
+    "year": 1994,
+    "era": "classic"
+  },
+  {
+    "id": "para-sa-masa",
+    "title": "Para sa Masa",
+    "artist": "Eraserheads",
+    "year": 1997,
+    "era": "classic"
+  },
+  {
+    "id": "maselang-bahaghari",
+    "title": "Maselang Bahaghari",
+    "artist": "Eraserheads",
+    "year": 1999,
+    "era": "classic"
+  },
+  {
+    "id": "tindahan-ni-aling-nena",
+    "title": "Tindahan ni Aling Nena",
+    "artist": "Eraserheads",
+    "year": 1993,
+    "era": "classic"
+  },
+  {
+    "id": "maling-akala",
+    "title": "Maling Akala",
+    "artist": "Eraserheads",
+    "year": 1993,
+    "era": "classic"
+  },
+  {
+    "id": "huwag-kang-matakot",
+    "title": "Huwag Kang Matakot",
+    "artist": "Eraserheads",
+    "year": 1997,
+    "era": "classic"
+  },
+  {
+    "id": "kaliwete",
+    "title": "Kaliwete",
+    "artist": "Eraserheads",
+    "year": 1999,
+    "era": "classic"
+  },
+  {
+    "id": "sa-wakas-eheads",
+    "title": "Sa Wakas",
+    "artist": "Eraserheads",
+    "year": 1997,
+    "era": "classic"
+  },
+  {
+    "id": "pula",
+    "title": "Pula",
+    "artist": "Eraserheads",
+    "year": 1997,
+    "era": "classic"
+  },
+  {
+    "id": "tikman",
+    "title": "Tikman",
+    "artist": "Eraserheads",
+    "year": 1996,
+    "era": "classic"
+  },
+  {
+    "id": "alkohol",
+    "title": "Alkohol",
+    "artist": "Eraserheads",
+    "year": 1997,
+    "era": "classic"
+  },
+  {
+    "id": "wating",
+    "title": "Wating",
+    "artist": "Eraserheads",
+    "year": 1994,
+    "era": "classic"
+  },
+  {
+    "id": "tama-ka",
+    "title": "Tama Ka",
+    "artist": "Eraserheads",
+    "year": 1995,
+    "era": "classic"
+  },
+  {
+    "id": "selo",
+    "title": "Selo",
+    "artist": "Eraserheads",
+    "year": 1999,
+    "era": "classic"
+  },
+  {
+    "id": "kisapmata",
+    "title": "Kisapmata",
+    "artist": "Rivermaya",
+    "year": 1996,
+    "era": "classic"
+  },
+  {
+    "id": "himala",
+    "title": "Himala",
+    "artist": "Rivermaya",
+    "year": 1997,
+    "era": "classic"
+  },
+  {
+    "id": "ulan-rivermaya",
+    "title": "Ulan",
+    "artist": "Rivermaya",
+    "year": 1994,
+    "era": "classic"
+  },
+  {
+    "id": "hinahanap-hanap-kita",
+    "title": "Hinahanap-Hanap Kita",
+    "artist": "Rivermaya",
+    "year": 1994,
+    "era": "classic"
+  },
+  {
+    "id": "elesi",
+    "title": "Elesi",
+    "artist": "Rivermaya",
+    "year": 1997,
+    "era": "classic"
+  },
+  {
+    "id": "panahon-na-naman",
+    "title": "Panahon Na Naman",
+    "artist": "Rivermaya",
+    "year": 1995,
+    "era": "classic"
+  },
+  {
+    "id": "liwanag-sa-dilim",
+    "title": "Liwanag sa Dilim",
+    "artist": "Rivermaya",
+    "year": 1996,
+    "era": "classic"
+  },
+  {
+    "id": "awit-ng-kabataan",
+    "title": "Awit ng Kabataan",
+    "artist": "Rivermaya",
+    "year": 1994,
+    "era": "classic"
+  },
+  {
+    "id": "kung-ayaw-mo-huwag-mo",
+    "title": "Kung Ayaw Mo, Huwag Mo",
+    "artist": "Rivermaya",
+    "year": 1999,
+    "era": "classic"
+  },
+  {
+    "id": "nerbyoso",
+    "title": "Nerbyoso",
+    "artist": "Rivermaya",
+    "year": 1998,
+    "era": "classic"
+  },
+  {
+    "id": "umaaraw-umuulan",
+    "title": "Umaaraw, Umuulan",
+    "artist": "Rivermaya",
+    "year": 2001,
+    "era": "classic"
+  },
+  {
+    "id": "balisong",
+    "title": "Balisong",
+    "artist": "Rivermaya",
+    "year": 2006,
+    "era": "classic"
+  },
+  {
+    "id": "wag-mong-aminin",
+    "title": "Wag Mong Aminin",
+    "artist": "Rivermaya",
+    "year": 2001,
+    "era": "classic"
+  },
+  {
+    "id": "diliman",
+    "title": "Diliman",
+    "artist": "Rivermaya",
+    "year": 1999,
+    "era": "classic"
+  },
+  {
+    "id": "hilo",
+    "title": "Hilo",
+    "artist": "Rivermaya",
+    "year": 1999,
+    "era": "classic"
+  },
+  {
+    "id": "imposible",
+    "title": "Imposible",
+    "artist": "Rivermaya",
+    "year": 2001,
+    "era": "classic"
+  },
+  {
+    "id": "posible",
+    "title": "Posible",
+    "artist": "Rivermaya",
+    "year": 2001,
+    "era": "classic"
+  },
+  {
+    "id": "luha-rivermaya",
+    "title": "Luha",
+    "artist": "Rivermaya",
+    "year": 1999,
+    "era": "classic"
+  },
+  {
+    "id": "harana-parokya",
+    "title": "Harana",
+    "artist": "Parokya ni Edgar",
+    "year": 1999,
+    "era": "classic"
+  },
+  {
+    "id": "gitara",
+    "title": "Gitara",
+    "artist": "Parokya ni Edgar",
+    "year": 2003,
+    "era": "classic"
+  },
+  {
+    "id": "halaga",
+    "title": "Halaga",
+    "artist": "Parokya ni Edgar",
+    "year": 1996,
+    "era": "classic"
+  },
+  {
+    "id": "inuman-na",
+    "title": "Inuman Na",
+    "artist": "Parokya ni Edgar",
+    "year": 1996,
+    "era": "classic"
+  },
+  {
+    "id": "buloy",
+    "title": "Buloy",
+    "artist": "Parokya ni Edgar",
+    "year": 1999,
+    "era": "classic"
+  },
+  {
+    "id": "bagsakan",
+    "title": "Bagsakan",
+    "artist": "Parokya ni Edgar",
+    "year": 2004,
+    "era": "classic"
+  },
+  {
+    "id": "mang-jose",
+    "title": "Mang Jose",
+    "artist": "Parokya ni Edgar",
+    "year": 2002,
+    "era": "classic"
+  },
+  {
+    "id": "sayang-parokya",
+    "title": "Sayang",
+    "artist": "Parokya ni Edgar",
+    "year": 2003,
+    "era": "classic"
+  },
+  {
+    "id": "halik-ng-hampaslupa",
+    "title": "Halik ng Hampaslupa",
+    "artist": "Parokya ni Edgar",
+    "year": 2005,
+    "era": "classic"
+  },
+  {
+    "id": "narda",
+    "title": "Narda",
+    "artist": "Kamikazee",
+    "year": 2006,
+    "era": "classic"
+  },
+  {
+    "id": "halik-kamikazee",
+    "title": "Halik",
+    "artist": "Kamikazee",
+    "year": 2006,
+    "era": "classic"
+  },
+  {
+    "id": "chiksilog",
+    "title": "Chiksilog",
+    "artist": "Kamikazee",
+    "year": 2006,
+    "era": "classic"
+  },
+  {
+    "id": "ambisyoso",
+    "title": "Ambisyoso",
+    "artist": "Kamikazee",
+    "year": 2009,
+    "era": "classic"
+  },
+  {
+    "id": "chikinini",
+    "title": "Chikinini",
+    "artist": "Kamikazee",
+    "year": 2006,
+    "era": "classic"
+  },
+  {
+    "id": "agent-ng-langit",
+    "title": "Agent ng Langit",
+    "artist": "Kamikazee",
+    "year": 2006,
+    "era": "classic"
+  },
+  {
+    "id": "surot",
+    "title": "Surot",
+    "artist": "Kamikazee",
+    "year": 2009,
+    "era": "classic"
+  },
+  {
+    "id": "diksyunaryo",
+    "title": "Diksyunaryo",
+    "artist": "Kamikazee",
+    "year": 2006,
+    "era": "classic"
+  },
+  {
+    "id": "noypi",
+    "title": "Noypi",
+    "artist": "Bamboo",
+    "year": 2004,
+    "era": "classic"
+  },
+  {
+    "id": "tatsulok",
+    "title": "Tatsulok",
+    "artist": "Bamboo",
+    "year": 2007,
+    "era": "classic"
+  },
+  {
+    "id": "probinsyana",
+    "title": "Probinsyana",
+    "artist": "Bamboo",
+    "year": 2004,
+    "era": "classic"
+  },
+  {
+    "id": "hiling",
+    "title": "Hiling",
+    "artist": "Bamboo",
+    "year": 2007,
+    "era": "classic"
+  },
+  {
+    "id": "masaya-bamboo",
+    "title": "Masaya",
+    "artist": "Bamboo",
+    "year": 2007,
+    "era": "classic"
+  },
+  {
+    "id": "torete",
+    "title": "Torete",
+    "artist": "Moonstar88",
+    "year": 2000,
+    "era": "classic"
+  },
+  {
+    "id": "sulat-moonstar",
+    "title": "Sulat",
+    "artist": "Moonstar88",
+    "year": 2008,
+    "era": "classic"
+  },
+  {
+    "id": "sundo",
+    "title": "Sundo",
+    "artist": "Imago",
+    "year": 2006,
+    "era": "classic"
+  },
+  {
+    "id": "akap",
+    "title": "Akap",
+    "artist": "Imago",
+    "year": 2007,
+    "era": "classic"
+  },
+  {
+    "id": "taralets",
+    "title": "Taralets",
+    "artist": "Imago",
+    "year": 2005,
+    "era": "classic"
+  },
+  {
+    "id": "anino-imago",
+    "title": "Anino",
+    "artist": "Imago",
+    "year": 2007,
+    "era": "classic"
+  },
+  {
+    "id": "walang-hanggan-imago",
+    "title": "Walang Hanggan",
+    "artist": "Imago",
+    "year": 2010,
+    "era": "classic"
+  },
+  {
+    "id": "jopay",
+    "title": "Jopay",
+    "artist": "Mayonnaise",
+    "year": 2006,
+    "era": "classic"
+  },
+  {
+    "id": "tayo-na-lang-dalawa",
+    "title": "Tayo Na Lang Dalawa",
+    "artist": "Mayonnaise",
+    "year": 2008,
+    "era": "classic"
+  },
+  {
+    "id": "dahilan-mayo",
+    "title": "Dahilan",
+    "artist": "Mayonnaise",
+    "year": 2008,
+    "era": "classic"
+  },
+  {
+    "id": "halik-aegis",
+    "title": "Halik",
+    "artist": "Aegis",
+    "year": 1998,
+    "era": "classic"
+  },
+  {
+    "id": "basang-basa-sa-ulan",
+    "title": "Basang-Basa sa Ulan",
+    "artist": "Aegis",
+    "year": 1998,
+    "era": "classic"
+  },
+  {
+    "id": "luha-aegis",
+    "title": "Luha",
+    "artist": "Aegis",
+    "year": 1999,
+    "era": "classic"
+  },
+  {
+    "id": "sinta-aegis",
+    "title": "Sinta",
+    "artist": "Aegis",
+    "year": 1999,
+    "era": "classic"
+  },
+  {
+    "id": "munting-pangarap",
+    "title": "Munting Pangarap",
+    "artist": "Aegis",
+    "year": 1999,
+    "era": "classic"
+  },
+  {
+    "id": "yakap-sa-dilim",
+    "title": "Yakap sa Dilim",
+    "artist": "APO Hiking Society",
+    "year": 1980,
+    "era": "classic"
+  },
+  {
+    "id": "panalangin",
+    "title": "Panalangin",
+    "artist": "APO Hiking Society",
+    "year": 1978,
+    "era": "classic"
+  },
+  {
+    "id": "batang-bata-ka-pa",
+    "title": "Batang-Bata Ka Pa",
+    "artist": "APO Hiking Society",
+    "year": 1978,
+    "era": "classic"
+  },
+  {
+    "id": "pumapatak-ang-ulan",
+    "title": "Pumapatak Ang Ulan",
+    "artist": "APO Hiking Society",
+    "year": 1978,
+    "era": "classic"
+  },
+  {
+    "id": "nakapagtataka-apo",
+    "title": "Nakapagtataka",
+    "artist": "APO Hiking Society",
+    "year": 1979,
+    "era": "classic"
+  },
+  {
+    "id": "doon-lang",
+    "title": "Doon Lang",
+    "artist": "APO Hiking Society",
+    "year": 1978,
+    "era": "classic"
+  },
+  {
+    "id": "ewan",
+    "title": "Ewan",
+    "artist": "APO Hiking Society",
+    "year": 1979,
+    "era": "classic"
+  },
+  {
+    "id": "mahirap-magmahal-ng-syota-ng-iba",
+    "title": "Mahirap Magmahal ng Syota ng Iba",
+    "artist": "APO Hiking Society",
+    "year": 1978,
+    "era": "classic"
+  },
+  {
+    "id": "kabilugan-ng-buwan",
+    "title": "Kabilugan ng Buwan",
+    "artist": "APO Hiking Society",
+    "year": 1983,
+    "era": "classic"
+  },
+  {
+    "id": "kaibigan",
+    "title": "Kaibigan",
+    "artist": "APO Hiking Society",
+    "year": 1978,
+    "era": "classic"
+  },
+  {
+    "id": "awit-ng-barkada",
+    "title": "Awit ng Barkada",
+    "artist": "APO Hiking Society",
+    "year": 1978,
+    "era": "classic"
+  },
+  {
+    "id": "salamat-the-dawn",
+    "title": "Salamat",
+    "artist": "The Dawn",
+    "year": 1989,
+    "era": "classic"
+  },
+  {
+    "id": "iisang-bangka-tayo",
+    "title": "Iisang Bangka Tayo",
+    "artist": "The Dawn",
+    "year": 1990,
+    "era": "classic"
+  },
+  {
+    "id": "hanggang",
+    "title": "Hanggang",
+    "artist": "Wency Cornejo",
+    "year": 1997,
+    "era": "classic"
+  },
+  {
+    "id": "kahit-kailan",
+    "title": "Kahit Kailan",
+    "artist": "South Border",
+    "year": 1996,
+    "era": "classic"
+  },
+  {
+    "id": "tuloy-pa-rin",
+    "title": "Tuloy Pa Rin",
+    "artist": "Neocolours",
+    "year": 1994,
+    "era": "classic"
+  },
+  {
+    "id": "kasalanan-ko-ba",
+    "title": "Kasalanan Ko Ba",
+    "artist": "Neocolours",
+    "year": 1994,
+    "era": "classic"
+  },
+  {
+    "id": "huwag-na-huwag-mong-sasabihin",
+    "title": "Huwag na Huwag Mong Sasabihin",
+    "artist": "Kitchie Nadal",
+    "year": 2004,
+    "era": "classic"
+  },
+  {
+    "id": "salamat-yeng",
+    "title": "Salamat",
+    "artist": "Yeng Constantino",
+    "year": 2007,
+    "era": "classic"
+  },
+  {
+    "id": "hawak-kamay",
+    "title": "Hawak Kamay",
+    "artist": "Yeng Constantino",
+    "year": 2007,
+    "era": "classic"
+  },
+  {
+    "id": "ikaw-yeng",
+    "title": "Ikaw",
+    "artist": "Yeng Constantino",
+    "year": 2006,
+    "era": "classic"
+  },
+  {
+    "id": "pwede-ba-yeng",
+    "title": "Pwede Ba",
+    "artist": "Yeng Constantino",
+    "year": 2008,
+    "era": "classic"
+  },
+  {
+    "id": "sana-ngayong-pasko",
+    "title": "Sana Ngayong Pasko",
+    "artist": "Ariel Rivera",
+    "year": 1992,
+    "era": "classic"
+  },
+  {
+    "id": "kung-wala-ka",
+    "title": "Kung Wala Ka",
+    "artist": "Hale",
+    "year": 2005,
+    "era": "classic"
+  },
+  {
+    "id": "kahit-na-hale",
+    "title": "Kahit Na",
+    "artist": "Hale",
+    "year": 2006,
+    "era": "classic"
+  },
+  {
+    "id": "kalesa",
+    "title": "Kalesa",
+    "artist": "Hale",
+    "year": 2006,
+    "era": "classic"
+  },
+  {
+    "id": "sumpa-hale",
+    "title": "Sumpa",
+    "artist": "Hale",
+    "year": 2006,
+    "era": "classic"
+  },
+  {
+    "id": "kahit-maputi-na-ang-buhok-ko",
+    "title": "Kahit Maputi Na Ang Buhok Ko",
+    "artist": "Rey Valera",
+    "year": 1982,
+    "era": "classic"
+  },
+  {
+    "id": "maging-sino-ka-man",
+    "title": "Maging Sino Ka Man",
+    "artist": "Rey Valera",
+    "year": 1983,
+    "era": "classic"
+  },
+  {
+    "id": "kung-kailangan-mo-ako",
+    "title": "Kung Kailangan Mo Ako",
+    "artist": "Rey Valera",
+    "year": 1983,
+    "era": "classic"
+  },
+  {
+    "id": "malayo-pa-ang-umaga",
+    "title": "Malayo Pa Ang Umaga",
+    "artist": "Rey Valera",
+    "year": 1983,
+    "era": "classic"
+  },
+  {
+    "id": "naaalala-ka-rey",
+    "title": "Naaalala Ka",
+    "artist": "Rey Valera",
+    "year": 1982,
+    "era": "classic"
+  },
+  {
+    "id": "tsinelas",
+    "title": "Tsinelas",
+    "artist": "Yano",
+    "year": 1994,
+    "era": "classic"
+  },
+  {
+    "id": "banal-na-aso-santong-kabayo",
+    "title": "Banal na Aso, Santong Kabayo",
+    "artist": "Yano",
+    "year": 1994,
+    "era": "classic"
+  },
+  {
+    "id": "senti",
+    "title": "Senti",
+    "artist": "Yano",
+    "year": 1994,
+    "era": "classic"
+  },
+  {
+    "id": "dayo",
+    "title": "Dayo",
+    "artist": "Yano",
+    "year": 1994,
+    "era": "classic"
+  },
+  {
+    "id": "esem",
+    "title": "Esem",
+    "artist": "Yano",
+    "year": 1994,
+    "era": "classic"
+  },
+  {
+    "id": "bawal-sa-akin",
+    "title": "Bawal sa Akin",
+    "artist": "Yano",
+    "year": 1994,
+    "era": "classic"
+  },
+  {
+    "id": "kumusta-na",
+    "title": "Kumusta Na",
+    "artist": "Yano",
+    "year": 1994,
+    "era": "classic"
+  },
+  {
+    "id": "iskolar-ng-bayan",
+    "title": "Iskolar ng Bayan",
+    "artist": "Yano",
+    "year": 1994,
+    "era": "classic"
+  },
+  {
+    "id": "bituing-walang-ningning",
+    "title": "Bituing Walang Ningning",
+    "artist": "Sharon Cuneta",
+    "year": 1985,
+    "era": "classic"
+  },
+  {
+    "id": "sana-wala-nang-wakas",
+    "title": "Sana'y Wala Nang Wakas",
+    "artist": "Sharon Cuneta",
+    "year": 1986,
+    "era": "classic"
+  },
+  {
+    "id": "pangarap-na-bituin",
+    "title": "Pangarap na Bituin",
+    "artist": "Sharon Cuneta",
+    "year": 1984,
+    "era": "classic"
+  },
+  {
+    "id": "ikaw-sharon",
+    "title": "Ikaw",
+    "artist": "Sharon Cuneta",
+    "year": 1997,
+    "era": "classic"
+  },
+  {
+    "id": "sana-maulit-muli",
+    "title": "Sana Maulit Muli",
+    "artist": "Gary Valenciano",
+    "year": 1995,
+    "era": "classic"
+  },
+  {
+    "id": "di-bale-na-lang",
+    "title": "Di Bale Na Lang",
+    "artist": "Gary Valenciano",
+    "year": 1987,
+    "era": "classic"
+  },
+  {
+    "id": "hanggang-sa-dulo-ng-walang-hanggan",
+    "title": "Hanggang sa Dulo ng Walang Hanggan",
+    "artist": "Gary Valenciano",
+    "year": 1999,
+    "era": "classic"
+  },
+  {
+    "id": "pasko-na-sinta-ko",
+    "title": "Pasko Na Sinta Ko",
+    "artist": "Gary Valenciano",
+    "year": 1986,
+    "era": "classic"
+  },
+  {
+    "id": "kapag-tumibok-ang-puso",
+    "title": "Kapag Tumibok Ang Puso",
+    "artist": "Donna Cruz",
+    "year": 1995,
+    "era": "classic"
+  },
+  {
+    "id": "bakit-papa",
+    "title": "Bakit Papa",
+    "artist": "Siakol",
+    "year": 1998,
+    "era": "classic"
+  },
+  {
+    "id": "pangarap-lang-kita",
+    "title": "Pangarap Lang Kita",
+    "artist": "Siakol",
+    "year": 1999,
+    "era": "classic"
+  },
+  {
+    "id": "barkada-siakol",
+    "title": "Barkada",
+    "artist": "Siakol",
+    "year": 1999,
+    "era": "classic"
+  },
+  {
+    "id": "peksman",
+    "title": "Peksman",
+    "artist": "Siakol",
+    "year": 2000,
+    "era": "classic"
+  },
+  {
+    "id": "itanong-mo-sa-mga-bata",
+    "title": "Itanong Mo Sa Mga Bata",
+    "artist": "Siakol",
+    "year": 1999,
+    "era": "classic"
+  },
+  {
+    "id": "nobela",
+    "title": "Nobela",
+    "artist": "Join the Club",
+    "year": 2005,
+    "era": "classic"
+  },
+  {
+    "id": "yugto-jtc",
+    "title": "Yugto",
+    "artist": "Join the Club",
+    "year": 2007,
+    "era": "classic"
+  },
+  {
+    "id": "hanggang-kailan-ol",
+    "title": "Hanggang Kailan",
+    "artist": "Orange & Lemons",
+    "year": 2005,
+    "era": "classic"
+  },
+  {
+    "id": "pinoy-ako",
+    "title": "Pinoy Ako",
+    "artist": "Orange & Lemons",
+    "year": 2005,
+    "era": "classic"
+  },
+  {
+    "id": "upuan",
+    "title": "Upuan",
+    "artist": "Gloc-9",
+    "year": 2009,
+    "era": "classic"
+  },
+  {
+    "id": "lando",
+    "title": "Lando",
+    "artist": "Gloc-9",
+    "year": 2007,
+    "era": "classic"
+  },
+  {
+    "id": "magda",
+    "title": "Magda",
+    "artist": "Gloc-9",
+    "year": 2009,
+    "era": "classic"
+  },
+  {
+    "id": "isang-lahi",
+    "title": "Isang Lahi",
+    "artist": "Regine Velasquez",
+    "year": 1989,
+    "era": "classic"
+  },
+  {
+    "id": "araw-gabi",
+    "title": "Araw-Gabi",
+    "artist": "Regine Velasquez",
+    "year": 1987,
+    "era": "classic"
+  },
+  {
+    "id": "kailangan-koy-ikaw",
+    "title": "Kailangan Ko'y Ikaw",
+    "artist": "Regine Velasquez",
+    "year": 2000,
+    "era": "classic"
+  },
+  {
+    "id": "narito-ako",
+    "title": "Narito Ako",
+    "artist": "Regine Velasquez",
+    "year": 1991,
+    "era": "classic"
+  },
+  {
+    "id": "pangako",
+    "title": "Pangako",
+    "artist": "Regine Velasquez",
+    "year": 1998,
+    "era": "classic"
+  },
+  {
+    "id": "sige-6cycle",
+    "title": "Sige",
+    "artist": "6cyclemind",
+    "year": 2003,
+    "era": "classic"
+  },
+  {
+    "id": "sandalan",
+    "title": "Sandalan",
+    "artist": "6cyclemind",
+    "year": 2005,
+    "era": "classic"
+  },
+  {
+    "id": "pwede-na",
+    "title": "Pwede Na",
+    "artist": "6cyclemind",
+    "year": 2007,
+    "era": "classic"
+  },
+  {
+    "id": "nalilito",
+    "title": "Nalilito",
+    "artist": "6cyclemind",
+    "year": 2005,
+    "era": "classic"
+  },
+  {
+    "id": "kasalanan-6cycle",
+    "title": "Kasalanan",
+    "artist": "6cyclemind",
+    "year": 2007,
+    "era": "classic"
+  },
+  {
+    "id": "biglaan",
+    "title": "Biglaan",
+    "artist": "6cyclemind",
+    "year": 2003,
+    "era": "classic"
+  },
+  {
+    "id": "aaminin",
+    "title": "Aaminin",
+    "artist": "6cyclemind",
+    "year": 2005,
+    "era": "classic"
+  },
+  {
+    "id": "prinsesa",
+    "title": "Prinsesa",
+    "artist": "Teeth",
+    "year": 1997,
+    "era": "classic"
+  },
+  {
+    "id": "lakas-tama",
+    "title": "Lakas Tama",
+    "artist": "Mike D. Angelo / Salbakuta",
+    "year": 2002,
+    "era": "classic"
+  },
+  {
+    "id": "ngayon-at-kailanman",
+    "title": "Ngayon at Kailanman",
+    "artist": "Basil Valdez",
+    "year": 1977,
+    "era": "classic"
+  },
+  {
+    "id": "kastilyong-buhangin",
+    "title": "Kastilyong Buhangin",
+    "artist": "Basil Valdez",
+    "year": 1977,
+    "era": "classic"
+  },
+  {
+    "id": "gaano-kadalas-ang-minsan",
+    "title": "Gaano Kadalas Ang Minsan",
+    "artist": "Basil Valdez",
+    "year": 1982,
+    "era": "classic"
+  },
+  {
+    "id": "bakit-labis-kitang-mahal",
+    "title": "Bakit Labis Kitang Mahal",
+    "artist": "Basil Valdez",
+    "year": 1984,
+    "era": "classic"
+  },
+  {
+    "id": "kailangan-kita",
+    "title": "Kailangan Kita",
+    "artist": "Ogie Alcasid",
+    "year": 1993,
+    "era": "classic"
+  },
+  {
+    "id": "hanggang-sa-iyo-na-lang",
+    "title": "Hanggang Sa Iyo Na Lang",
+    "artist": "Ogie Alcasid",
+    "year": 2000,
+    "era": "classic"
+  },
+  {
+    "id": "ikaw-lamang-ogie",
+    "title": "Ikaw Lamang",
+    "artist": "Ogie Alcasid",
+    "year": 2007,
+    "era": "classic"
+  },
+  {
+    "id": "ipagpatawad-mo",
+    "title": "Ipagpatawad Mo",
+    "artist": "Janno Gibbs",
+    "year": 1990,
+    "era": "classic"
+  },
+  {
+    "id": "pagdating-ng-panahon",
+    "title": "Pagdating ng Panahon",
+    "artist": "Ice Seguerra",
+    "year": 2001,
+    "era": "classic"
+  },
+  {
+    "id": "umiiyak-ang-puso",
+    "title": "Umiiyak Ang Puso",
+    "artist": "April Boy Regino",
+    "year": 1995,
+    "era": "classic"
+  },
+  {
+    "id": "paano-ang-puso-ko",
+    "title": "Paano Ang Puso Ko",
+    "artist": "April Boy Regino",
+    "year": 1997,
+    "era": "classic"
+  },
+  {
+    "id": "bakit-pa-jessa",
+    "title": "Bakit Pa",
+    "artist": "Jessa Zaragoza",
+    "year": 1997,
+    "era": "classic"
+  },
+  {
+    "id": "siya-ba-ang-dahilan",
+    "title": "Siya Ba Ang Dahilan",
+    "artist": "Jessa Zaragoza",
+    "year": 1999,
+    "era": "classic"
+  },
+  {
+    "id": "kahit-isang-saglit",
+    "title": "Kahit Isang Saglit",
+    "artist": "Martin Nievera",
+    "year": 1999,
+    "era": "classic"
+  },
+  {
+    "id": "wala-na-bang-pag-ibig",
+    "title": "Wala Na Bang Pag-ibig",
+    "artist": "Jaya",
+    "year": 1996,
+    "era": "classic"
+  },
+  {
+    "id": "dahil-tanging-ikaw",
+    "title": "Dahil Tanging Ikaw",
+    "artist": "Jaya",
+    "year": 1997,
+    "era": "classic"
+  },
+  {
+    "id": "hari-ng-sablay",
+    "title": "Hari Ng Sablay",
+    "artist": "Sugarfree",
+    "year": 2003,
+    "era": "classic"
+  },
+  {
+    "id": "kwarto",
+    "title": "Kwarto",
+    "artist": "Sugarfree",
+    "year": 2003,
+    "era": "classic"
+  },
+  {
+    "id": "tulog-na",
+    "title": "Tulog Na",
+    "artist": "Sugarfree",
+    "year": 2003,
+    "era": "classic"
+  },
+  {
+    "id": "bulag-pipi-at-bingi",
+    "title": "Bulag, Pipi at Bingi",
+    "artist": "Freddie Aguilar",
+    "year": 1979,
+    "era": "classic"
+  },
+  {
+    "id": "wala-nang-iba-sugarfree",
+    "title": "Wala Nang Iba",
+    "artist": "Sugarfree",
+    "year": 2006,
+    "era": "classic"
+  },
+  {
+    "id": "makita-kang-muli",
+    "title": "Makita Kang Muli",
+    "artist": "Sugarfree",
+    "year": 2003,
+    "era": "classic"
+  },
+  {
+    "id": "unang-tikim",
+    "title": "Unang Tikim",
+    "artist": "Silent Sanctuary",
+    "year": 2007,
+    "era": "classic"
+  },
+  {
+    "id": "kundiman-ss",
+    "title": "Kundiman",
+    "artist": "Silent Sanctuary",
+    "year": 2007,
+    "era": "classic"
+  },
+  {
+    "id": "sa-yo-ss",
+    "title": "Sa'yo",
+    "artist": "Silent Sanctuary",
+    "year": 2009,
+    "era": "classic"
+  },
+  {
+    "id": "sana-ako-nalang",
+    "title": "Sana Ako Nalang",
+    "artist": "Silent Sanctuary",
+    "year": 2007,
+    "era": "classic"
+  },
+  {
+    "id": "ikaw-lamang-ss",
+    "title": "Ikaw Lamang",
+    "artist": "Silent Sanctuary",
+    "year": 2013,
+    "era": "classic"
+  },
+  {
+    "id": "bumalik-ka-na-sa-kin",
+    "title": "Bumalik Ka Na Sa'kin",
+    "artist": "Silent Sanctuary",
+    "year": 2013,
+    "era": "classic"
+  },
+  {
+    "id": "bitiw",
+    "title": "Bitiw",
+    "artist": "Sponge Cola",
+    "year": 2006,
+    "era": "classic"
+  },
+  {
+    "id": "tambay",
+    "title": "Tambay",
+    "artist": "Sponge Cola",
+    "year": 2011,
+    "era": "classic"
+  },
+  {
+    "id": "kay-tagal-kitang-hinintay",
+    "title": "Kay Tagal Kitang Hinintay",
+    "artist": "Sponge Cola",
+    "year": 2006,
+    "era": "classic"
+  },
+  {
+    "id": "kung-ako-ba-siya",
+    "title": "Kung Ako Ba Siya",
+    "artist": "Sponge Cola",
+    "year": 2008,
+    "era": "classic"
+  },
+  {
+    "id": "tuliro",
+    "title": "Tuliro",
+    "artist": "Sponge Cola",
+    "year": 2004,
+    "era": "classic"
+  },
+  {
+    "id": "di-na-mababawi",
+    "title": "Di Na Mababawi",
+    "artist": "Sponge Cola",
+    "year": 2011,
+    "era": "classic"
+  },
+  {
+    "id": "nakapagtataka-sc",
+    "title": "Nakapagtataka",
+    "artist": "Sponge Cola",
+    "year": 2004,
+    "era": "classic"
+  },
+  {
+    "id": "sugod",
+    "title": "Sugod",
+    "artist": "Sandwich",
+    "year": 2006,
+    "era": "classic"
+  },
+  {
+    "id": "humanda-ka",
+    "title": "Humanda Ka",
+    "artist": "Sandwich",
+    "year": 2008,
+    "era": "classic"
+  },
+  {
+    "id": "suntok-sa-buwan",
+    "title": "Suntok Sa Buwan",
+    "artist": "Session Road",
+    "year": 2001,
+    "era": "classic"
+  },
+  {
+    "id": "nandito-lang-ako",
+    "title": "Nandito Lang Ako",
+    "artist": "Shamrock",
+    "year": 2007,
+    "era": "classic"
+  },
+  {
+    "id": "palagot-sa-yero",
+    "title": "Palagot sa Yero",
+    "artist": "Grin Department",
+    "year": 2003,
+    "era": "classic"
+  },
+  {
+    "id": "magbalik",
+    "title": "Magbalik",
+    "artist": "Callalily",
+    "year": 2006,
+    "era": "classic"
+  },
+  {
+    "id": "pasensya-ka-na-cueshe",
+    "title": "Pasensya Ka Na",
+    "artist": "Cueshe",
+    "year": 2006,
+    "era": "classic"
+  },
+  {
+    "id": "multo-sa-paningin",
+    "title": "Multo sa Paningin",
+    "artist": "The Youth",
+    "year": 1990,
+    "era": "classic"
+  },
+  {
+    "id": "halik-sa-araw",
+    "title": "Halik Sa Araw",
+    "artist": "Wolfgang",
+    "year": 1997,
+    "era": "classic"
+  },
+  {
+    "id": "natutulog-kong-mundo",
+    "title": "Natutulog Kong Mundo",
+    "artist": "Wolfgang",
+    "year": 1996,
+    "era": "classic"
+  },
+  {
+    "id": "payaso",
+    "title": "Payaso",
+    "artist": "Razorback",
+    "year": 1997,
+    "era": "classic"
+  },
+  {
+    "id": "unos",
+    "title": "Unos",
+    "artist": "Slapshock",
+    "year": 2002,
+    "era": "classic"
+  },
+  {
+    "id": "lintik",
+    "title": "Lintik",
+    "artist": "Brownman Revival",
+    "year": 2005,
+    "era": "classic"
+  },
+  {
+    "id": "muli-brownman",
+    "title": "Muli",
+    "artist": "Brownman Revival",
+    "year": 2005,
+    "era": "classic"
+  },
+  {
+    "id": "salawikain",
+    "title": "Salawikain",
+    "artist": "Brownman Revival",
+    "year": 2005,
+    "era": "classic"
+  },
+  {
+    "id": "gusto-ko-lamang-sa-buhay",
+    "title": "Gusto Ko Lamang sa Buhay",
+    "artist": "Brownman Revival",
+    "year": 2005,
+    "era": "classic"
+  },
+  {
+    "id": "paniwalaan-mo",
+    "title": "Paniwalaan Mo",
+    "artist": "Brownman Revival",
+    "year": 2005,
+    "era": "classic"
+  },
+  {
+    "id": "mga-kababayan-ko",
+    "title": "Mga Kababayan Ko",
+    "artist": "Francis Magalona",
+    "year": 1990,
+    "era": "classic"
+  },
+  {
+    "id": "halalan",
+    "title": "Halalan",
+    "artist": "Francis Magalona",
+    "year": 1992,
+    "era": "classic"
+  },
+  {
+    "id": "humanap-ka-ng-panget",
+    "title": "Humanap Ka ng Panget",
+    "artist": "Andrew E.",
+    "year": 1990,
+    "era": "classic"
+  },
+  {
+    "id": "kailanman-gary",
+    "title": "Kailanman",
+    "artist": "Gary Valenciano",
+    "year": 1998,
+    "era": "classic"
+  },
+  {
+    "id": "muntik-na-kitang-minahal",
+    "title": "Muntik Na Kitang Minahal",
+    "artist": "True Faith",
+    "year": 1995,
+    "era": "classic"
+  },
+  {
+    "id": "awit-para-sa-kanya",
+    "title": "Awit Para Sa Kanya",
+    "artist": "True Faith",
+    "year": 1995,
+    "era": "classic"
+  },
+  {
+    "id": "habang-may-buhay",
+    "title": "Habang May Buhay",
+    "artist": "AfterImage",
+    "year": 1994,
+    "era": "classic"
+  },
+  {
+    "id": "ang-pusa-at-ang-daga",
+    "title": "Ang Pusa at ang Daga",
+    "artist": "Pedicab",
+    "year": 2005,
+    "era": "classic"
+  },
+  {
+    "id": "nosi-ba-lasi",
+    "title": "Nosi Ba Lasi",
+    "artist": "Sampaguita",
+    "year": 1980,
+    "era": "classic"
+  },
+  {
+    "id": "tao-sampaguita",
+    "title": "Tao",
+    "artist": "Sampaguita",
+    "year": 1978,
+    "era": "classic"
+  },
+  {
+    "id": "bonggahan",
+    "title": "Bonggahan",
+    "artist": "Sampaguita",
+    "year": 1978,
+    "era": "classic"
+  },
+  {
+    "id": "ako-y-isang-pinoy",
+    "title": "Ako'y Isang Pinoy",
+    "artist": "Coritha",
+    "year": 1978,
+    "era": "classic"
+  },
+  {
+    "id": "iduyan-mo",
+    "title": "Iduyan Mo",
+    "artist": "Nonoy Zuniga",
+    "year": 1981,
+    "era": "classic"
+  },
+  {
+    "id": "gaano-kita-kamahal",
+    "title": "Gaano Kita Kamahal",
+    "artist": "Celeste Legaspi",
+    "year": 1979,
+    "era": "classic"
+  },
+  {
+    "id": "buwan",
+    "title": "Buwan",
+    "artist": "Juan Karlos",
+    "year": 2018,
+    "era": "2010s"
+  },
+  {
+    "id": "demonyo",
+    "title": "Demonyo",
+    "artist": "Juan Karlos",
+    "year": 2019,
+    "era": "2010s"
+  },
+  {
+    "id": "ere",
+    "title": "Ere",
+    "artist": "Juan Karlos",
+    "year": 2021,
+    "era": "2010s"
+  },
+  {
+    "id": "tadhana",
+    "title": "Tadhana",
+    "artist": "Up Dharma Down",
+    "year": 2012,
+    "era": "2010s"
+  },
+  {
+    "id": "oo",
+    "title": "Oo",
+    "artist": "Up Dharma Down",
+    "year": 2008,
+    "era": "2010s"
+  },
+  {
+    "id": "indak",
+    "title": "Indak",
+    "artist": "Up Dharma Down",
+    "year": 2019,
+    "era": "2010s"
+  },
+  {
+    "id": "sigurado-udd",
+    "title": "Sigurado",
+    "artist": "Up Dharma Down",
+    "year": 2012,
+    "era": "2010s"
+  },
+  {
+    "id": "anino-udd",
+    "title": "Anino",
+    "artist": "Up Dharma Down",
+    "year": 2012,
+    "era": "2010s"
+  },
+  {
+    "id": "sana-ibttz",
+    "title": "Sana",
+    "artist": "I Belong to the Zoo",
+    "year": 2018,
+    "era": "2010s"
+  },
+  {
+    "id": "balang-araw",
+    "title": "Balang Araw",
+    "artist": "I Belong to the Zoo",
+    "year": 2018,
+    "era": "2010s"
+  },
+  {
+    "id": "sanay-di-nalang",
+    "title": "Sana'y Di Nalang",
+    "artist": "I Belong to the Zoo",
+    "year": 2018,
+    "era": "2010s"
+  },
+  {
+    "id": "patawad-ibttz",
+    "title": "Patawad",
+    "artist": "I Belong to the Zoo",
+    "year": 2019,
+    "era": "2010s"
+  },
+  {
+    "id": "mundo",
+    "title": "Mundo",
+    "artist": "IV of Spades",
+    "year": 2018,
+    "era": "2010s"
+  },
+  {
+    "id": "bata-dahan-dahan",
+    "title": "Bata, Dahan-Dahan!",
+    "artist": "IV of Spades",
+    "year": 2018,
+    "era": "2010s"
+  },
+  {
+    "id": "ilaw-sa-daan",
+    "title": "Ilaw sa Daan",
+    "artist": "IV of Spades",
+    "year": 2016,
+    "era": "2010s"
+  },
+  {
+    "id": "dulo-ivos",
+    "title": "Dulo",
+    "artist": "IV of Spades",
+    "year": 2019,
+    "era": "2010s"
+  },
+  {
+    "id": "nanaman",
+    "title": "Nanaman",
+    "artist": "IV of Spades",
+    "year": 2018,
+    "era": "2010s"
+  },
+  {
+    "id": "kahit-ayaw-mo-na",
+    "title": "Kahit Ayaw Mo Na",
+    "artist": "This Band",
+    "year": 2017,
+    "era": "2010s"
+  },
+  {
+    "id": "hindi-na-nga",
+    "title": "Hindi Na Nga",
+    "artist": "This Band",
+    "year": 2018,
+    "era": "2010s"
+  },
+  {
+    "id": "malaya",
+    "title": "Malaya",
+    "artist": "Moira Dela Torre",
+    "year": 2018,
+    "era": "2010s"
+  },
+  {
+    "id": "tagpuan",
+    "title": "Tagpuan",
+    "artist": "Moira Dela Torre",
+    "year": 2018,
+    "era": "2010s"
+  },
+  {
+    "id": "titibo-tibo",
+    "title": "Titibo-tibo",
+    "artist": "Moira Dela Torre",
+    "year": 2017,
+    "era": "2010s"
+  },
+  {
+    "id": "ikaw-at-ako-moira",
+    "title": "Ikaw at Ako",
+    "artist": "Moira Dela Torre & Jason Marvin",
+    "year": 2018,
+    "era": "2010s"
+  },
+  {
+    "id": "kumpas",
+    "title": "Kumpas",
+    "artist": "Moira Dela Torre",
+    "year": 2018,
+    "era": "2010s"
+  },
+  {
+    "id": "idlip",
+    "title": "Idlip",
+    "artist": "Moira Dela Torre",
+    "year": 2018,
+    "era": "2010s"
+  },
+  {
+    "id": "kung-di-rin-lang-ikaw",
+    "title": "Kung 'Di Rin Lang Ikaw",
+    "artist": "December Avenue",
+    "year": 2017,
+    "era": "2010s"
+  },
+  {
+    "id": "sa-ngalan-ng-pag-ibig",
+    "title": "Sa Ngalan ng Pag-ibig",
+    "artist": "December Avenue",
+    "year": 2018,
+    "era": "2010s"
+  },
+  {
+    "id": "huling-sandali",
+    "title": "Huling Sandali",
+    "artist": "December Avenue",
+    "year": 2016,
+    "era": "2010s"
+  },
+  {
+    "id": "eroplanong-papel",
+    "title": "Eroplanong Papel",
+    "artist": "December Avenue",
+    "year": 2016,
+    "era": "2010s"
+  },
+  {
+    "id": "dahan",
+    "title": "Dahan",
+    "artist": "December Avenue",
+    "year": 2019,
+    "era": "2010s"
+  },
+  {
+    "id": "nyebe",
+    "title": "Nyebe",
+    "artist": "December Avenue",
+    "year": 2018,
+    "era": "2010s"
+  },
+  {
+    "id": "kahit-pa",
+    "title": "Kahit Pa",
+    "artist": "December Avenue",
+    "year": 2016,
+    "era": "2010s"
+  },
+  {
+    "id": "bulong",
+    "title": "Bulong",
+    "artist": "December Avenue",
+    "year": 2018,
+    "era": "2010s"
+  },
+  {
+    "id": "sa-wakas-da",
+    "title": "Sa Wakas",
+    "artist": "December Avenue",
+    "year": 2016,
+    "era": "2010s"
+  },
+  {
+    "id": "tala",
+    "title": "Tala",
+    "artist": "Sarah Geronimo",
+    "year": 2016,
+    "era": "2010s"
+  },
+  {
+    "id": "kilometro",
+    "title": "Kilometro",
+    "artist": "Sarah Geronimo",
+    "year": 2015,
+    "era": "2010s"
+  },
+  {
+    "id": "ikot-ikot",
+    "title": "Ikot-Ikot",
+    "artist": "Sarah Geronimo",
+    "year": 2013,
+    "era": "2010s"
+  },
+  {
+    "id": "tayo",
+    "title": "Tayo",
+    "artist": "Sarah Geronimo",
+    "year": 2014,
+    "era": "2010s"
+  },
+  {
+    "id": "sa-iyo-sarah",
+    "title": "Sa Iyo",
+    "artist": "Sarah Geronimo",
+    "year": 2013,
+    "era": "2010s"
+  },
+  {
+    "id": "kwento-sarah",
+    "title": "Kwento",
+    "artist": "Sarah Geronimo",
+    "year": 2013,
+    "era": "2010s"
+  },
+  {
+    "id": "sino-nga-ba-siya",
+    "title": "Sino Nga Ba Siya",
+    "artist": "Sarah Geronimo",
+    "year": 2014,
+    "era": "2010s"
+  },
+  {
+    "id": "imahe",
+    "title": "Imahe",
+    "artist": "Magnus Haven",
+    "year": 2019,
+    "era": "2010s"
+  },
+  {
+    "id": "kathang-isip",
+    "title": "Kathang Isip",
+    "artist": "Ben&Ben",
+    "year": 2017,
+    "era": "2010s"
+  },
+  {
+    "id": "araw-araw",
+    "title": "Araw-Araw",
+    "artist": "Ben&Ben",
+    "year": 2019,
+    "era": "2010s"
+  },
+  {
+    "id": "pagtingin",
+    "title": "Pagtingin",
+    "artist": "Ben&Ben",
+    "year": 2019,
+    "era": "2010s"
+  },
+  {
+    "id": "masyado-pang-maaga",
+    "title": "Masyado Pang Maaga",
+    "artist": "Ben&Ben",
+    "year": 2019,
+    "era": "2010s"
+  },
+  {
+    "id": "pagsibol",
+    "title": "Pagsibol",
+    "artist": "Ben&Ben",
+    "year": 2019,
+    "era": "2010s"
+  },
+  {
+    "id": "susi-benben",
+    "title": "Susi",
+    "artist": "Ben&Ben",
+    "year": 2019,
+    "era": "2010s"
+  },
+  {
+    "id": "palagi-tj",
+    "title": "Palagi",
+    "artist": "TJ Monterde",
+    "year": 2015,
+    "era": "2010s"
+  },
+  {
+    "id": "ikaw-at-ako-tj",
+    "title": "Ikaw at Ako",
+    "artist": "TJ Monterde",
+    "year": 2014,
+    "era": "2010s"
+  },
+  {
+    "id": "mahika-tj",
+    "title": "Mahika",
+    "artist": "TJ Monterde & KZ Tandingan",
+    "year": 2019,
+    "era": "2010s"
+  },
+  {
+    "id": "dating-tayo",
+    "title": "Dating Tayo",
+    "artist": "TJ Monterde",
+    "year": 2016,
+    "era": "2010s"
+  },
+  {
+    "id": "ilaw-tj",
+    "title": "Ilaw",
+    "artist": "TJ Monterde",
+    "year": 2017,
+    "era": "2010s"
+  },
+  {
+    "id": "huling-sayaw",
+    "title": "Huling Sayaw",
+    "artist": "Kamikazee",
+    "year": 2011,
+    "era": "2010s"
+  },
+  {
+    "id": "buko",
+    "title": "Buko",
+    "artist": "Jireh Lim",
+    "year": 2014,
+    "era": "2010s"
+  },
+  {
+    "id": "di-na-muli",
+    "title": "Di Na Muli",
+    "artist": "Itchyworms",
+    "year": 2010,
+    "era": "2010s"
+  },
+  {
+    "id": "kabataang-pinoy",
+    "title": "Kabataang Pinoy",
+    "artist": "Itchyworms",
+    "year": 2008,
+    "era": "2010s"
+  },
+  {
+    "id": "sana-naman",
+    "title": "Sana Naman",
+    "artist": "Itchyworms",
+    "year": 2008,
+    "era": "2010s"
+  },
+  {
+    "id": "akin-ka-na-lang",
+    "title": "Akin Ka Na Lang",
+    "artist": "Morissette",
+    "year": 2015,
+    "era": "2010s"
+  },
+  {
+    "id": "anong-nangyari-sa-ating-dalawa",
+    "title": "Anong Nangyari Sa Ating Dalawa",
+    "artist": "Morissette",
+    "year": 2014,
+    "era": "2010s"
+  },
+  {
+    "id": "huwag-ka-nang-humirit",
+    "title": "Huwag Ka Nang Humirit",
+    "artist": "Ron Henley",
+    "year": 2013,
+    "era": "2010s"
+  },
+  {
+    "id": "sirena",
+    "title": "Sirena",
+    "artist": "Gloc-9",
+    "year": 2012,
+    "era": "2010s"
+  },
+  {
+    "id": "simpleng-tao",
+    "title": "Simpleng Tao",
+    "artist": "Gloc-9",
+    "year": 2010,
+    "era": "2010s"
+  },
+  {
+    "id": "walang-natira",
+    "title": "Walang Natira",
+    "artist": "Gloc-9",
+    "year": 2011,
+    "era": "2010s"
+  },
+  {
+    "id": "hari-ng-tondo",
+    "title": "Hari ng Tondo",
+    "artist": "Gloc-9",
+    "year": 2012,
+    "era": "2010s"
+  },
+  {
+    "id": "barbero",
+    "title": "Barbero",
+    "artist": "Gloc-9",
+    "year": 2014,
+    "era": "2010s"
+  },
+  {
+    "id": "patawad-paalam",
+    "title": "Patawad, Paalam",
+    "artist": "Moira Dela Torre & Ben&Ben",
+    "year": 2019,
+    "era": "2010s"
+  },
+  {
+    "id": "hayaan-mo-sila",
+    "title": "Hayaan Mo Sila",
+    "artist": "Ex Battalion",
+    "year": 2018,
+    "era": "2010s"
+  },
+  {
+    "id": "sila",
+    "title": "Sila",
+    "artist": "SUD",
+    "year": 2016,
+    "era": "2010s"
+  },
+  {
+    "id": "baliw-sud",
+    "title": "Baliw",
+    "artist": "SUD",
+    "year": 2017,
+    "era": "2010s"
+  },
+  {
+    "id": "zebbiana",
+    "title": "Zebbiana",
+    "artist": "Skusta Clee",
+    "year": 2019,
+    "era": "2010s"
+  },
+  {
+    "id": "dati",
+    "title": "Dati",
+    "artist": "Sam Concepcion & Tippy Dos Santos",
+    "year": 2013,
+    "era": "2010s"
+  },
+  {
+    "id": "paligoy-ligoy",
+    "title": "Paligoy-Ligoy",
+    "artist": "Nik Makino",
+    "year": 2018,
+    "era": "2010s"
+  },
+  {
+    "id": "hindi-tayo-pwede",
+    "title": "Hindi Tayo Pwede",
+    "artist": "The Juans",
+    "year": 2018,
+    "era": "2010s"
+  },
+  {
+    "id": "umagang-kay-ganda-juans",
+    "title": "Umagang Kay Ganda",
+    "artist": "The Juans",
+    "year": 2016,
+    "era": "2010s"
+  },
+  {
+    "id": "yugto-rico",
+    "title": "Yugto",
+    "artist": "Rico Blanco",
+    "year": 2012,
+    "era": "2010s"
+  },
+  {
+    "id": "antukin",
+    "title": "Antukin",
+    "artist": "Rico Blanco",
+    "year": 2008,
+    "era": "2010s"
+  },
+  {
+    "id": "lipad",
+    "title": "Lipad",
+    "artist": "Rico Blanco",
+    "year": 2015,
+    "era": "2010s"
+  },
+  {
+    "id": "paraisong-tinta",
+    "title": "Paraisong Tinta",
+    "artist": "Rico Blanco",
+    "year": 2012,
+    "era": "2010s"
+  },
+  {
+    "id": "laro-autotelic",
+    "title": "Laro",
+    "artist": "Autotelic",
+    "year": 2016,
+    "era": "2010s"
+  },
+  {
+    "id": "takipsilim",
+    "title": "Takipsilim",
+    "artist": "Autotelic",
+    "year": 2016,
+    "era": "2010s"
+  },
+  {
+    "id": "gising-autotelic",
+    "title": "Gising",
+    "artist": "Autotelic",
+    "year": 2018,
+    "era": "2010s"
+  },
+  {
+    "id": "pagsuko",
+    "title": "Pagsuko",
+    "artist": "Chang",
+    "year": 2010,
+    "era": "2010s"
+  },
+  {
+    "id": "nasaan-ka-pupil",
+    "title": "Nasaan Ka",
+    "artist": "Pupil",
+    "year": 2007,
+    "era": "2010s"
+  },
+  {
+    "id": "nasaan-ka-na-nyoy",
+    "title": "Nasaan Ka Na",
+    "artist": "Nyoy Volante",
+    "year": 2011,
+    "era": "2010s"
+  },
+  {
+    "id": "para-sa-akin-sitti",
+    "title": "Para Sa Akin",
+    "artist": "Sitti",
+    "year": 2006,
+    "era": "2010s"
+  },
+  {
+    "id": "pusong-bato",
+    "title": "Pusong Bato",
+    "artist": "Jona",
+    "year": 2015,
+    "era": "2010s"
+  },
+  {
+    "id": "patuloy-ang-pangarap",
+    "title": "Patuloy Ang Pangarap",
+    "artist": "Angeline Quinto",
+    "year": 2012,
+    "era": "2010s"
+  },
+  {
+    "id": "at-ang-hirap",
+    "title": "At Ang Hirap",
+    "artist": "Angeline Quinto",
+    "year": 2013,
+    "era": "2010s"
+  },
+  {
+    "id": "pagbigyang-muli",
+    "title": "Pagbigyang Muli",
+    "artist": "Erik Santos",
+    "year": 2010,
+    "era": "2010s"
+  },
+  {
+    "id": "simpleng-tulad-mo",
+    "title": "Simpleng Tulad Mo",
+    "artist": "Daniel Padilla",
+    "year": 2013,
+    "era": "2010s"
+  },
+  {
+    "id": "iyong-iyon-lang",
+    "title": "Iyong-Iyon Lang",
+    "artist": "Daniel Padilla",
+    "year": 2014,
+    "era": "2010s"
+  },
+  {
+    "id": "hanap-hanap",
+    "title": "Hanap-Hanap",
+    "artist": "Nadine Lustre",
+    "year": 2015,
+    "era": "2010s"
+  },
+  {
+    "id": "mahal-ko-o-mahal-ako",
+    "title": "Mahal Ko O Mahal Ako",
+    "artist": "KZ Tandingan",
+    "year": 2017,
+    "era": "2010s"
+  },
+  {
+    "id": "laro-maja",
+    "title": "Laro",
+    "artist": "Maja Salvador",
+    "year": 2014,
+    "era": "2010s"
+  },
+  {
+    "id": "pasensya-ka-na-ss",
+    "title": "Pasensya Ka Na",
+    "artist": "Silent Sanctuary",
+    "year": 2013,
+    "era": "2010s"
+  },
+  {
+    "id": "palad-ss",
+    "title": "Palad",
+    "artist": "Silent Sanctuary",
+    "year": 2013,
+    "era": "2010s"
+  },
+  {
+    "id": "di-ka-sayang",
+    "title": "Di Ka Sayang",
+    "artist": "Ben&Ben",
+    "year": 2019,
+    "era": "2010s"
+  },
+  {
+    "id": "pasalubong",
+    "title": "Pasalubong",
+    "artist": "Ben&Ben",
+    "year": 2018,
+    "era": "2010s"
+  },
+  {
+    "id": "luna-benben",
+    "title": "Luna",
+    "artist": "Ben&Ben",
+    "year": 2019,
+    "era": "2010s"
+  },
+  {
+    "id": "banda-sos",
+    "title": "Banda",
+    "artist": "She's Only Sixteen",
+    "year": 2014,
+    "era": "2010s"
+  },
+  {
+    "id": "sulyap-sos",
+    "title": "Sulyap",
+    "artist": "She's Only Sixteen",
+    "year": 2016,
+    "era": "2010s"
+  },
+  {
+    "id": "chararat",
+    "title": "Chararat",
+    "artist": "Cheats",
+    "year": 2015,
+    "era": "2010s"
+  },
+  {
+    "id": "gusto-ko-ng-baboy",
+    "title": "Gusto Ko Ng Baboy",
+    "artist": "Radioactive Sago Project",
+    "year": 2000,
+    "era": "classic"
+  },
+  {
+    "id": "payo",
+    "title": "Payo",
+    "artist": "Moira Dela Torre",
+    "year": 2018,
+    "era": "2010s"
+  },
+  {
+    "id": "sundo-moira",
+    "title": "Sundo",
+    "artist": "Moira Dela Torre",
+    "year": 2018,
+    "era": "2010s"
+  },
+  {
+    "id": "tagu-taguan",
+    "title": "Tagu-Taguan",
+    "artist": "Moira Dela Torre",
+    "year": 2018,
+    "era": "2010s"
+  },
+  {
+    "id": "sa-bawat-sandali",
+    "title": "Sa Bawat Sandali",
+    "artist": "I Belong to the Zoo",
+    "year": 2019,
+    "era": "2010s"
+  },
+  {
+    "id": "kung-para-sa-akin",
+    "title": "Kung Para Sa Akin",
+    "artist": "Moira Dela Torre",
+    "year": 2018,
+    "era": "2010s"
+  },
+  {
+    "id": "uhaw",
+    "title": "Uhaw",
+    "artist": "Dilaw",
+    "year": 2023,
+    "era": "2020s"
+  },
+  {
+    "id": "dilaw-maki",
+    "title": "Dilaw",
+    "artist": "Maki",
+    "year": 2024,
+    "era": "2020s"
+  },
+  {
+    "id": "pasilyo",
+    "title": "Pasilyo",
+    "artist": "SunKissed Lola",
+    "year": 2022,
+    "era": "2020s"
+  },
+  {
+    "id": "umaasa",
+    "title": "Umaasa",
+    "artist": "Calein",
+    "year": 2021,
+    "era": "2020s"
+  },
+  {
+    "id": "nangangamba",
+    "title": "Nangangamba",
+    "artist": "Zack Tabudlo",
+    "year": 2021,
+    "era": "2020s"
+  },
+  {
+    "id": "binibini",
+    "title": "Binibini",
+    "artist": "Zack Tabudlo",
+    "year": 2020,
+    "era": "2020s"
+  },
+  {
+    "id": "pano",
+    "title": "Pano",
+    "artist": "Zack Tabudlo",
+    "year": 2021,
+    "era": "2020s"
+  },
+  {
+    "id": "habang-buhay",
+    "title": "Habang Buhay",
+    "artist": "Zack Tabudlo",
+    "year": 2021,
+    "era": "2020s"
+  },
+  {
+    "id": "yakap-zack",
+    "title": "Yakap",
+    "artist": "Zack Tabudlo",
+    "year": 2021,
+    "era": "2020s"
+  },
+  {
+    "id": "iba-zack",
+    "title": "Iba",
+    "artist": "Zack Tabudlo",
+    "year": 2021,
+    "era": "2020s"
+  },
+  {
+    "id": "simula-pa-nung-una",
+    "title": "Simula Pa Nung Una",
+    "artist": "Cup of Joe",
+    "year": 2022,
+    "era": "2020s"
+  },
+  {
+    "id": "estranghero",
+    "title": "Estranghero",
+    "artist": "Cup of Joe",
+    "year": 2023,
+    "era": "2020s"
+  },
+  {
+    "id": "tingin",
+    "title": "Tingin",
+    "artist": "Cup of Joe",
+    "year": 2023,
+    "era": "2020s"
+  },
+  {
+    "id": "multo",
+    "title": "Multo",
+    "artist": "Cup of Joe",
+    "year": 2024,
+    "era": "2020s"
+  },
+  {
+    "id": "mananatili",
+    "title": "Mananatili",
+    "artist": "Cup of Joe",
+    "year": 2022,
+    "era": "2020s"
+  },
+  {
+    "id": "ikaw-pa-rin-coj",
+    "title": "Ikaw Pa Rin",
+    "artist": "Cup of Joe",
+    "year": 2023,
+    "era": "2020s"
+  },
+  {
+    "id": "isa-lang",
+    "title": "Isa lang",
+    "artist": "Arthur Nery",
+    "year": 2021,
+    "era": "2020s"
+  },
+  {
+    "id": "pagsamo",
+    "title": "Pagsamo",
+    "artist": "Arthur Nery",
+    "year": 2021,
+    "era": "2020s"
+  },
+  {
+    "id": "binhi",
+    "title": "Binhi",
+    "artist": "Arthur Nery",
+    "year": 2021,
+    "era": "2020s"
+  },
+  {
+    "id": "higa",
+    "title": "Higa",
+    "artist": "Arthur Nery",
+    "year": 2020,
+    "era": "2020s"
+  },
+  {
+    "id": "paninindigan-kita",
+    "title": "Paninindigan Kita",
+    "artist": "Ben&Ben",
+    "year": 2021,
+    "era": "2020s"
+  },
+  {
+    "id": "sa-susunod-na-habang-buhay",
+    "title": "Sa Susunod na Habang Buhay",
+    "artist": "Ben&Ben",
+    "year": 2020,
+    "era": "2020s"
+  },
+  {
+    "id": "kapangyarihan",
+    "title": "Kapangyarihan",
+    "artist": "Ben&Ben & SB19",
+    "year": 2024,
+    "era": "2020s"
+  },
+  {
+    "id": "kayumanggi",
+    "title": "Kayumanggi",
+    "artist": "Ben&Ben",
+    "year": 2021,
+    "era": "2020s"
+  },
+  {
+    "id": "paubaya",
+    "title": "Paubaya",
+    "artist": "Moira Dela Torre",
+    "year": 2020,
+    "era": "2020s"
+  },
+  {
+    "id": "ikaw-lang",
+    "title": "Ikaw Lang",
+    "artist": "NOBITA",
+    "year": 2021,
+    "era": "2020s"
+  },
+  {
+    "id": "unang-sayaw",
+    "title": "Unang Sayaw",
+    "artist": "NOBITA",
+    "year": 2020,
+    "era": "2020s"
+  },
+  {
+    "id": "paano-uusad",
+    "title": "Paano Uusad",
+    "artist": "NOBITA",
+    "year": 2021,
+    "era": "2020s"
+  },
+  {
+    "id": "sining",
+    "title": "Sining",
+    "artist": "Dionela ft. Jay R",
+    "year": 2024,
+    "era": "2020s"
+  },
+  {
+    "id": "gento",
+    "title": "Gento",
+    "artist": "SB19",
+    "year": 2023,
+    "era": "2020s"
+  },
+  {
+    "id": "mapa",
+    "title": "MAPA",
+    "artist": "SB19",
+    "year": 2021,
+    "era": "2020s"
+  },
+  {
+    "id": "puhon",
+    "title": "Puhon",
+    "artist": "SB19",
+    "year": 2023,
+    "era": "2020s"
+  },
+  {
+    "id": "ligaya-sb19",
+    "title": "Ligaya",
+    "artist": "SB19",
+    "year": 2021,
+    "era": "2020s"
+  },
+  {
+    "id": "hanggang-sa-huli-sb19",
+    "title": "Hanggang sa Huli",
+    "artist": "SB19",
+    "year": 2021,
+    "era": "2020s"
+  },
+  {
+    "id": "mana-sb19",
+    "title": "Mana",
+    "artist": "SB19",
+    "year": 2022,
+    "era": "2020s"
+  },
+  {
+    "id": "tahanan",
+    "title": "Tahanan",
+    "artist": "Adie",
+    "year": 2021,
+    "era": "2020s"
+  },
+  {
+    "id": "paraluman",
+    "title": "Paraluman",
+    "artist": "Adie",
+    "year": 2021,
+    "era": "2020s"
+  },
+  {
+    "id": "mahika-adie",
+    "title": "Mahika",
+    "artist": "Adie & Janine Berdin",
+    "year": 2022,
+    "era": "2020s"
+  },
+  {
+    "id": "sawa-na",
+    "title": "Sawa Na",
+    "artist": "Adie",
+    "year": 2022,
+    "era": "2020s"
+  },
+  {
+    "id": "gusto-ko-nang-bumitaw",
+    "title": "Gusto Ko Nang Bumitaw",
+    "artist": "Morissette",
+    "year": 2021,
+    "era": "2020s"
+  },
+  {
+    "id": "oksihina",
+    "title": "Oksihina",
+    "artist": "Magnus Haven",
+    "year": 2020,
+    "era": "2020s"
+  },
+  {
+    "id": "carino",
+    "title": "Cariño",
+    "artist": "Kyle Raphael",
+    "year": 2023,
+    "era": "2020s"
+  },
+  {
+    "id": "saan-maki",
+    "title": "Saan?",
+    "artist": "Maki",
+    "year": 2023,
+    "era": "2020s"
+  },
+  {
+    "id": "namumula",
+    "title": "Namumula",
+    "artist": "Maki",
+    "year": 2024,
+    "era": "2020s"
+  },
+  {
+    "id": "bakit-maki",
+    "title": "Bakit",
+    "artist": "Maki",
+    "year": 2023,
+    "era": "2020s"
+  },
+  {
+    "id": "ako-naman-muna",
+    "title": "Ako Naman Muna",
+    "artist": "Angela Ken",
+    "year": 2022,
+    "era": "2020s"
+  },
+  {
+    "id": "sinta-rob",
+    "title": "Sinta",
+    "artist": "Rob Deniel",
+    "year": 2020,
+    "era": "2020s"
+  },
+  {
+    "id": "ulap-rob",
+    "title": "Ulap",
+    "artist": "Rob Deniel",
+    "year": 2021,
+    "era": "2020s"
+  },
+  {
+    "id": "gusto-ko-sana",
+    "title": "Gusto Ko Sana",
+    "artist": "Rob Deniel",
+    "year": 2022,
+    "era": "2020s"
+  },
+  {
+    "id": "walang-alam",
+    "title": "Walang Alam",
+    "artist": "Healy After Dark",
+    "year": 2022,
+    "era": "2020s"
+  },
+  {
+    "id": "sandali-mrld",
+    "title": "Sandali",
+    "artist": "mrld",
+    "year": 2021,
+    "era": "2020s"
+  },
+  {
+    "id": "pantropiko",
+    "title": "Pantropiko",
+    "artist": "BINI",
+    "year": 2023,
+    "era": "2020s"
+  },
+  {
+    "id": "salamin-salamin",
+    "title": "Salamin, Salamin",
+    "artist": "BINI",
+    "year": 2024,
+    "era": "2020s"
+  },
+  {
+    "id": "lagi-bini",
+    "title": "Lagi",
+    "artist": "BINI",
+    "year": 2022,
+    "era": "2020s"
+  },
+  {
+    "id": "karera",
+    "title": "Karera",
+    "artist": "BINI",
+    "year": 2023,
+    "era": "2020s"
+  },
+  {
+    "id": "huwag-muna-tayong-umuwi",
+    "title": "Huwag Muna Tayong Umuwi",
+    "artist": "BINI",
+    "year": 2024,
+    "era": "2020s"
+  },
+  {
+    "id": "di-na-kailangan-bini",
+    "title": "'Di Na Kailangan",
+    "artist": "BINI",
+    "year": 2024,
+    "era": "2020s"
+  },
+  {
+    "id": "magkunwari",
+    "title": "Magkunwari ('Di Man Tayo)",
+    "artist": "December Avenue",
+    "year": 2020,
+    "era": "2020s"
+  },
+  {
+    "id": "palayo",
+    "title": "Palayo",
+    "artist": "Lola Amour",
+    "year": 2023,
+    "era": "2020s"
+  },
+  {
+    "id": "makasarili",
+    "title": "Makasarili",
+    "artist": "Lola Amour",
+    "year": 2022,
+    "era": "2020s"
+  },
+  {
+    "id": "pahinga-aljames",
+    "title": "Pahinga",
+    "artist": "Al James",
+    "year": 2022,
+    "era": "2020s"
+  },
+  {
+    "id": "nadarang",
+    "title": "Nadarang",
+    "artist": "Shanti Dope",
+    "year": 2019,
+    "era": "2010s"
+  },
+  {
+    "id": "para-sa-sarili",
+    "title": "Para Sa Sarili",
+    "artist": "Hev Abi",
+    "year": 2023,
+    "era": "2020s"
+  },
+  {
+    "id": "sulyap-overoctober",
+    "title": "Sulyap",
+    "artist": "Over October",
+    "year": 2021,
+    "era": "2020s"
+  },
+  {
+    "id": "panaginip-unique",
+    "title": "Panaginip",
+    "artist": "Unique Salonga",
+    "year": 2021,
+    "era": "2020s"
+  },
+  {
+    "id": "g-na-g",
+    "title": "G Na G",
+    "artist": "Flow G",
+    "year": 2020,
+    "era": "2020s"
+  },
+  {
+    "id": "kalawakan",
+    "title": "Kalawakan",
+    "artist": "Dilaw",
+    "year": 2023,
+    "era": "2020s"
+  },
+  {
+    "id": "sansinukob",
+    "title": "Sansinukob",
+    "artist": "Dilaw",
+    "year": 2024,
+    "era": "2020s"
+  },
+  {
+    "id": "wine-coj",
+    "title": "Tingin-Tingin",
+    "artist": "Cup of Joe",
+    "year": 2023,
+    "era": "2020s"
+  },
+  {
+    "id": "sinta-coj",
+    "title": "Sinta",
+    "artist": "Cup of Joe",
+    "year": 2022,
+    "era": "2020s"
+  },
+  {
+    "id": "palagi-dionela",
+    "title": "Palagi",
+    "artist": "Dionela",
+    "year": 2023,
+    "era": "2020s"
+  },
+  {
+    "id": "saan-dionela",
+    "title": "Saan",
+    "artist": "Dionela",
+    "year": 2024,
+    "era": "2020s"
+  },
+  {
+    "id": "iliw-sb19",
+    "title": "Iliw",
+    "artist": "SB19",
+    "year": 2023,
+    "era": "2020s"
+  },
+  {
+    "id": "nyebe-sb19",
+    "title": "Nyebe",
+    "artist": "SB19",
+    "year": 2022,
+    "era": "2020s"
+  },
+  {
+    "id": "hanggang-sa-dulo-sb19",
+    "title": "Hanggang Sa Dulo",
+    "artist": "SB19",
+    "year": 2021,
+    "era": "2020s"
+  },
+  {
+    "id": "tahanan-moira",
+    "title": "Tahanan",
+    "artist": "Moira Dela Torre",
+    "year": 2020,
+    "era": "2020s"
+  },
+  {
+    "id": "ikaw-at-ako-zack",
+    "title": "Ikaw at Ako",
+    "artist": "Zack Tabudlo",
+    "year": 2021,
+    "era": "2020s"
+  },
+  {
+    "id": "sa-piling-mo",
+    "title": "Sa Piling Mo",
+    "artist": "Angeline Quinto",
+    "year": 2012,
+    "era": "2010s"
+  },
+  {
+    "id": "hindi-ko-kaya",
+    "title": "Hindi Ko Kaya",
+    "artist": "Jessa Zaragoza",
+    "year": 1999,
+    "era": "classic"
+  },
+  {
+    "id": "di-na-mag-iisa",
+    "title": "Di Na Mag-iisa",
+    "artist": "Regine Velasquez",
+    "year": 1994,
+    "era": "classic"
+  },
+  {
+    "id": "sa-aking-pag-iisa",
+    "title": "Sa Aking Pag-iisa",
+    "artist": "Regine Velasquez",
+    "year": 1991,
+    "era": "classic"
+  },
+  {
+    "id": "urong-sulong",
+    "title": "Urong Sulong",
+    "artist": "Regine Velasquez",
+    "year": 1993,
+    "era": "classic"
+  },
+  {
+    "id": "dadalhin",
+    "title": "Dadalhin",
+    "artist": "Regine Velasquez",
+    "year": 2001,
+    "era": "classic"
+  },
+  {
+    "id": "ikaw-ang-pag-ibig",
+    "title": "Ikaw Ang Pag-ibig",
+    "artist": "Piolo Pascual",
+    "year": 2011,
+    "era": "2010s"
+  },
+  {
+    "id": "gising-na",
+    "title": "Gising Na",
+    "artist": "Johnoy Danao",
+    "year": 2012,
+    "era": "2010s"
+  },
+  {
+    "id": "lapit",
+    "title": "Lapit",
+    "artist": "Yeng Constantino",
+    "year": 2008,
+    "era": "classic"
+  },
+  {
+    "id": "habambuhay",
+    "title": "Habambuhay",
+    "artist": "Yeng Constantino",
+    "year": 2014,
+    "era": "2010s"
+  },
+  {
+    "id": "tadhana-moira",
+    "title": "Tadhana",
+    "artist": "Moira Dela Torre",
+    "year": 2017,
+    "era": "2010s"
+  },
+  {
+    "id": "ikaw-at-akin",
+    "title": "Ikaw at Akin",
+    "artist": "Moira Dela Torre",
+    "year": 2018,
+    "era": "2010s"
+  },
+  {
+    "id": "sa-kabukiran",
+    "title": "Sa Kabukiran",
+    "artist": "Sylvia La Torre",
+    "year": 1950,
+    "era": "classic"
+  },
+  {
+    "id": "magtanim-ay-di-biro",
+    "title": "Magtanim Ay Di Biro",
+    "artist": "Traditional / various",
+    "year": 1940,
+    "era": "classic"
+  },
+  {
+    "id": "leron-leron-sinta",
+    "title": "Leron Leron Sinta",
+    "artist": "Traditional / various",
+    "year": 1940,
+    "era": "classic"
+  },
+  {
+    "id": "bahay-kubo",
+    "title": "Bahay Kubo",
+    "artist": "Traditional / various",
+    "year": 1940,
+    "era": "classic"
+  },
+  {
+    "id": "paruparong-bukid",
+    "title": "Paruparong Bukid",
+    "artist": "Traditional / various",
+    "year": 1940,
+    "era": "classic"
+  },
+  {
+    "id": "pamulinawen",
+    "title": "Pamulinawen",
+    "artist": "Traditional / various",
+    "year": 1940,
+    "era": "classic"
+  },
+  {
+    "id": "sarung-banggi",
+    "title": "Sarung Banggi",
+    "artist": "Potenciano Gregorio",
+    "year": 1910,
+    "era": "classic"
+  },
+  {
+    "id": "matiisin",
+    "title": "Matiisin",
+    "artist": "Cup of Joe",
+    "year": 2023,
+    "era": "2020s"
+  },
+  {
+    "id": "tayo-sa-dilim",
+    "title": "Tayo sa Dilim",
+    "artist": "Ben&Ben",
+    "year": 2021,
+    "era": "2020s"
+  },
+  {
+    "id": "sa-susunod-na-lang",
+    "title": "Sa Susunod Na Lang",
+    "artist": "NOBITA",
+    "year": 2021,
+    "era": "2020s"
+  },
+  {
+    "id": "huwag-kang-matakot-moira",
+    "title": "Huwag Kang Matakot",
+    "artist": "Moira Dela Torre",
+    "year": 2020,
+    "era": "2020s"
+  },
+  {
+    "id": "ikaw-lamang-janno",
+    "title": "Ikaw Lang Ang Mamahalin",
+    "artist": "Janno Gibbs",
+    "year": 1992,
+    "era": "classic"
+  },
+  {
+    "id": "hanggang-kailan-kita-mamahalin",
+    "title": "Hanggang Kailan Kita Mamahalin",
+    "artist": "Jolina Magdangal",
+    "year": 1999,
+    "era": "classic"
+  },
+  {
+    "id": "laging-tapat",
+    "title": "Laging Tapat",
+    "artist": "Jolina Magdangal",
+    "year": 1999,
+    "era": "classic"
+  },
+  {
+    "id": "tuloy-pa-rin-ang-pasko",
+    "title": "Tuloy Pa Rin Ang Pasko",
+    "artist": "APO Hiking Society",
+    "year": 1991,
+    "era": "classic"
+  },
+  {
+    "id": "pasko-na-naman",
+    "title": "Pasko Na Naman",
+    "artist": "APO Hiking Society",
+    "year": 1976,
+    "era": "classic"
+  },
+  {
+    "id": "ang-pasko-ay-sumapit",
+    "title": "Ang Pasko Ay Sumapit",
+    "artist": "Traditional / various",
+    "year": 1933,
+    "era": "classic"
+  },
+  {
+    "id": "namamasko",
+    "title": "Namamasko",
+    "artist": "Traditional / various",
+    "year": 1950,
+    "era": "classic"
+  },
+  {
+    "id": "kawit-kawit",
+    "title": "Kawit-Kawit",
+    "artist": "Parokya ni Edgar",
+    "year": 2005,
+    "era": "classic"
+  },
+  {
+    "id": "swimming-bird",
+    "title": "Saan Na Nga Ba",
+    "artist": "APO Hiking Society",
+    "year": 1983,
+    "era": "classic"
+  },
+  {
+    "id": "saan-na-nga-bang-mga-nako",
+    "title": "Saan Na Nga Ba'ng Mga Nako",
+    "artist": "APO Hiking Society",
+    "year": 1983,
+    "era": "classic"
+  },
+  {
+    "id": "kumot-at-unan",
+    "title": "Bakit Ngayon Ka Lang",
+    "artist": "Pops Fernandez",
+    "year": 1997,
+    "era": "classic"
+  },
+  {
+    "id": "bakit-ngayon-ka-lang",
+    "title": "Bakit Ngayon Ka Lang",
+    "artist": "Ogie Alcasid & Regine Velasquez",
+    "year": 2001,
+    "era": "classic"
+  },
+  {
+    "id": "ikaw-lamang-sarah",
+    "title": "Ikaw Lamang",
+    "artist": "Sarah Geronimo",
+    "year": 2014,
+    "era": "2010s"
+  },
+  {
+    "id": "wala-nang-iba-jona",
+    "title": "Wala Nang Iba",
+    "artist": "Jona",
+    "year": 2017,
+    "era": "2010s"
+  },
+  {
+    "id": "tanging-ikaw",
+    "title": "Tanging Ikaw",
+    "artist": "Ebe Dancel",
+    "year": 2015,
+    "era": "2010s"
+  },
+  {
+    "id": "ligawan",
+    "title": "Ligawan",
+    "artist": "Ebe Dancel",
+    "year": 2011,
+    "era": "2010s"
+  },
+  {
+    "id": "paano-na-ang-puso-ko-ebe",
+    "title": "Paano Na Ang Puso Ko",
+    "artist": "Ebe Dancel",
+    "year": 2011,
+    "era": "2010s"
+  },
+  {
+    "id": "sana-naman-sugarfree",
+    "title": "Sana Naman",
+    "artist": "Sugarfree",
+    "year": 2006,
+    "era": "classic"
+  },
+  {
+    "id": "mariposa",
+    "title": "Mariposa",
+    "artist": "Sugarfree",
+    "year": 2006,
+    "era": "classic"
+  },
+  {
+    "id": "tabo",
+    "title": "Tabo",
+    "artist": "Sugarfree",
+    "year": 2003,
+    "era": "classic"
+  },
+  {
+    "id": "sa-isang-sulyap-mo",
+    "title": "Sa Isang Sulyap Mo",
+    "artist": "Hangad",
+    "year": 2002,
+    "era": "classic"
+  },
+  {
+    "id": "selos-sandwich",
+    "title": "Selos",
+    "artist": "Sandwich",
+    "year": 2008,
+    "era": "classic"
+  },
+  {
+    "id": "tayo-na-lang-kasi",
+    "title": "Tayo Na Lang Kasi",
+    "artist": "Mayonnaise",
+    "year": 2008,
+    "era": "classic"
+  },
+  {
+    "id": "migraine-alt",
+    "title": "Mabuti Pa",
+    "artist": "Moonstar88",
+    "year": 2008,
+    "era": "classic"
+  },
+  {
+    "id": "kapit-imago",
+    "title": "Kapit",
+    "artist": "Imago",
+    "year": 2007,
+    "era": "classic"
+  },
+  {
+    "id": "sige-na",
+    "title": "Sige Na",
+    "artist": "6cyclemind",
+    "year": 2005,
+    "era": "classic"
+  },
+  {
+    "id": "sige-na-nga",
+    "title": "Sige Na Nga",
+    "artist": "6cyclemind",
+    "year": 2005,
+    "era": "classic"
+  },
+  {
+    "id": "naaalala-ka-pa-ba",
+    "title": "Naaalala Ka Pa Ba",
+    "artist": "6cyclemind",
+    "year": 2007,
+    "era": "classic"
+  },
+  {
+    "id": "wala-kang-papalit",
+    "title": "Wala Kang Papalit",
+    "artist": "Sponge Cola",
+    "year": 2008,
+    "era": "classic"
+  },
+  {
+    "id": "22-skip-alt",
+    "title": "Tambay Na Lang",
+    "artist": "Sponge Cola",
+    "year": 2011,
+    "era": "classic"
+  },
+  {
+    "id": "ulan-cueshe",
+    "title": "Ulan",
+    "artist": "Cueshe",
+    "year": 2005,
+    "era": "classic"
+  },
+  {
+    "id": "stars-alt",
+    "title": "Magbalik Ka",
+    "artist": "Callalily",
+    "year": 2007,
+    "era": "classic"
+  },
+  {
+    "id": "lunes",
+    "title": "Lunes",
+    "artist": "Join the Club",
+    "year": 2007,
+    "era": "classic"
+  },
+  {
+    "id": "dycyembre",
+    "title": "Dycyembre",
+    "artist": "Pedicab",
+    "year": 2005,
+    "era": "classic"
+  },
+  {
+    "id": "manhid",
+    "title": "Manhid",
+    "artist": "Moonstar88",
+    "year": 2007,
+    "era": "classic"
+  },
+  {
+    "id": "walang-kapalit",
+    "title": "Walang Kapalit",
+    "artist": "Ogie Alcasid",
+    "year": 2003,
+    "era": "classic"
+  },
+  {
+    "id": "binibini-brownman",
+    "title": "Binibini",
+    "artist": "Brownman Revival",
+    "year": 2005,
+    "era": "classic"
+  },
+  {
+    "id": "iyong-iyo-francis",
+    "title": "Iyong-Iyo",
+    "artist": "Francis Magalona",
+    "year": 1995,
+    "era": "classic"
+  },
+  {
+    "id": "mga-praning",
+    "title": "Mga Praning",
+    "artist": "Francis Magalona",
+    "year": 1990,
+    "era": "classic"
+  },
+  {
+    "id": "bilib-ka-ba",
+    "title": "Bilib Ka Ba",
+    "artist": "Andrew E.",
+    "year": 1995,
+    "era": "classic"
+  }
+]
